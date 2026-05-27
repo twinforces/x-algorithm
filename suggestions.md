@@ -1,4 +1,4 @@
-# Proposal: Improve Block/Mute Weighting for Growing Accounts
+# Proposal: Remove Hecklers Veto! Improve Block/Mute Weighting for Accounts
 
 ## Problem Statement
 
